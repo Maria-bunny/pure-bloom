@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Pure&Bloom logo: stylized flower with cream drop inside -->
+  <circle cx="60" cy="60" r="56" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="2"/>
+  <!-- Petals -->
+  <ellipse cx="60" cy="28" rx="14" ry="22" fill="#D8C8D8" transform="rotate(0 60 60)"/>
+  <ellipse cx="60" cy="28" rx="14" ry="22" fill="#D8C8D8" transform="rotate(72 60 60)"/>
+  <ellipse cx="60" cy="28" rx="14" ry="22" fill="#D8C8D8" transform="rotate(144 60 60)"/>
+  <ellipse cx="60" cy="28" rx="14" ry="22" fill="#D8C8D8" transform="rotate(216 60 60)"/>
+  <ellipse cx="60" cy="28" rx="14" ry="22" fill="#D8C8D8" transform="rotate(288 60 60)"/>
+  <!-- Center cream drop -->
+  <path d="M60 48 C52 58, 52 68, 60 76 C68 68, 68 58, 60 48Z" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="1.5"/>
+  <ellipse cx="58" cy="56" rx="3" ry="4" fill="white" opacity="0.6"/>
+  <!-- Stem hint -->
+  <path d="M60 78 Q58 88 56 95" stroke="#6B5F4C" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M56 90 Q50 88 46 85" stroke="#6B5F4C" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>

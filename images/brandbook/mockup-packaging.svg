@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <defs>
+    <linearGradient id="pkg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F0E6"/>
+      <stop offset="100%" stop-color="#D8C8D8"/>
+    </linearGradient>
+    <pattern id="botanical" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M20 4 Q16 12 20 20 Q24 12 20 4" stroke="#6B5F4C" stroke-width="0.6" fill="none" opacity="0.25"/>
+      <circle cx="20" cy="8" r="2" fill="#D8C8D8" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="250" fill="url(#pkg-bg)"/>
+  <rect width="400" height="250" fill="url(#botanical)"/>
+  <!-- Box shadow -->
+  <ellipse cx="200" cy="220" rx="70" ry="8" fill="#2C1B10" opacity="0.08"/>
+  <!-- Tube body -->
+  <rect x="155" y="55" width="90" height="155" rx="14" fill="#FFFFFF" stroke="#6B5F4C" stroke-width="1.5"/>
+  <!-- Cap -->
+  <rect x="148" y="42" width="104" height="22" rx="8" fill="#6B5F4C" opacity="0.35"/>
+  <rect x="160" y="38" width="80" height="8" rx="4" fill="#6B5F4C" opacity="0.2"/>
+  <!-- Botanical ornament on tube -->
+  <path d="M200 80 Q185 95 190 115 Q200 105 210 115 Q215 95 200 80" stroke="#6B5F4C" stroke-width="1" fill="#D8C8D8" fill-opacity="0.3"/>
+  <path d="M175 130 Q200 120 225 130" stroke="#6B5F4C" stroke-width="0.8" fill="none" opacity="0.5"/>
+  <path d="M178 145 Q200 135 222 145" stroke="#6B5F4C" stroke-width="0.8" fill="none" opacity="0.5"/>
+  <circle cx="200" cy="75" r="6" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="0.8"/>
+  <!-- Logo area -->
+  <circle cx="200" cy="168" r="14" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="1"/>
+  <path d="M200 160 C196 166 196 172 200 176 C204 172 204 166 200 160Z" fill="#D8C8D8"/>
+  <!-- Brand text -->
+  <text x="200" y="198" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="11" fill="#6B5F4C">Pure&amp;Bloom</text>
+  <text x="200" y="212" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#6B5F4C" opacity="0.7">C2;06=ONI89 :@5<</text>
+  <!-- Side elements -->
+  <ellipse cx="95" cy="140" rx="18" ry="28" fill="#D8C8D8" fill-opacity="0.25" stroke="#6B5F4C" stroke-width="0.8" transform="rotate(-25 95 140)"/>
+  <ellipse cx="305" cy="130" rx="14" ry="22" fill="#D8C8D8" fill-opacity="0.2" stroke="#6B5F4C" stroke-width="0.8" transform="rotate(20 305 130)"/>
+</svg>

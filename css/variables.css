@@ -1,0 +1,47 @@
+/* Pure&Bloom — CSS Variables */
+:root {
+  /* Brand palette */
+  --color-olive: #6B5F4C;
+  --color-dark: #2C1B10;
+  --color-cream: #F5F0E6;
+  --color-lilac: #D8C8D8;
+  --color-white: #FFFFFF;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, var(--color-cream) 0%, var(--color-lilac) 50%, #E8DDD0 100%);
+  --gradient-warm: linear-gradient(180deg, var(--color-cream) 0%, #EDE6DA 100%);
+  --gradient-accent: linear-gradient(135deg, var(--color-olive) 0%, #5A4F3E 100%);
+
+  /* Typography */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Lato', sans-serif;
+  --font-accent: 'Playfair Display', serif;
+
+  --size-h1: 32px;
+  --size-h2: 24px;
+  --size-body: 16px;
+  --size-accent: 18px;
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-xl: 80px;
+
+  /* Layout */
+  --max-width: 1200px;
+  --header-height: 72px;
+  --border-radius: 12px;
+  --border-radius-sm: 8px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(44, 27, 16, 0.08);
+  --shadow-md: 0 4px 20px rgba(44, 27, 16, 0.12);
+  --shadow-lg: 0 8px 32px rgba(44, 27, 16, 0.16);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+  --transition-slow: 0.5s ease;
+}

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Брендбук Pure&Bloom — фирменный стиль, логотип, палитра, типографика">
+  <title>Брендбук — Pure&Bloom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/brandbook.css">
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Pure&Bloom — на главную">
+        <img src="images/logo.svg" alt="" class="logo__img" width="40" height="40">
+        Pure&amp;Bloom
+      </a>
+      <nav class="nav" role="navigation" aria-label="Основная навигация">
+        <button class="nav__toggle" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="about.html" class="nav__link">О фабрике</a></li>
+          <li><a href="products.html" class="nav__link">Продукция</a></li>
+          <li><a href="production.html" class="nav__link">Производство</a></li>
+          <li><a href="brandbook.html" class="nav__link">Брендбук</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title fade-in">Брендбук</h1>
+        <p class="page-hero__subtitle fade-in">Фирменный стиль Pure&amp;Bloom</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Brandbook navigation -->
+        <nav class="brandbook-nav fade-in" aria-label="Разделы брендбука">
+          <a href="#positioning" class="brandbook-nav__link brandbook-nav__link--active">Позиционирование</a>
+          <a href="#logo" class="brandbook-nav__link">Логотип</a>
+          <a href="#palette" class="brandbook-nav__link">Палитра</a>
+          <a href="#typography" class="brandbook-nav__link">Типографика</a>
+          <a href="#voice" class="brandbook-nav__link">Голос бренда</a>
+          <a href="#rules" class="brandbook-nav__link">Правила</a>
+          <a href="#mockups" class="brandbook-nav__link">Носители</a>
+        </nav>
+
+        <!-- Positioning -->
+        <div class="brandbook-section fade-in" id="positioning">
+          <div class="section-title">
+            <span class="accent-text">Кто мы</span>
+            <h2>Позиционирование</h2>
+          </div>
+          <div class="positioning-grid">
+            <div class="positioning-card">
+              <div class="positioning-card__label">Слоган</div>
+              <div class="positioning-card__value">Красота начинается с заботы о себе</div>
+            </div>
+            <div class="positioning-card">
+              <div class="positioning-card__label">Суть бренда</div>
+              <div class="positioning-card__value">Натуральная косметика, усиливающая женскую энергию и уверенность через ритуалы ухода за кожей</div>
+            </div>
+            <div class="positioning-card">
+              <div class="positioning-card__label">Целевая аудитория</div>
+              <div class="positioning-card__value">Женщины 25–45 лет, ценящие натуральность, экологичность и осознанные ритуалы ухода за собой</div>
+            </div>
+            <div class="positioning-card">
+              <div class="positioning-card__label">Архетип</div>
+              <div class="positioning-card__value">«Заботливый» + «Маг» — нежная забота, соединённая с трансформирующей силой природы</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Logo -->
+        <div class="brandbook-section fade-in" id="logo">
+          <div class="section-title">
+            <span class="accent-text">Символ</span>
+            <h2>Логотип</h2>
+          </div>
+          <div class="logo-showcase">
+            <div class="logo-showcase__preview">
+              <img src="images/logo.svg" alt="Логотип Pure&Bloom — стилизованный цветок с каплей крема" width="180" height="180">
+            </div>
+            <div class="logo-showcase__desc">
+              <p>Логотип Pure&amp;Bloom представляет собой стилизованный цветок с каплей крема внутри. Пять лепестков символизируют гармонию природы, а капля — чистоту и нежность ухода.</p>
+              <p>Минимальный отступ вокруг логотипа — высота символа. Недопустимо: растягивание, поворот, изменение цветов, размещение на пёстрых фонах.</p>
+              <p>Файл логотипа: <code>images/logo.svg</code></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Palette -->
+        <div class="brandbook-section fade-in" id="palette">
+          <div class="section-title">
+            <span class="accent-text">Цвета</span>
+            <h2>Фирменная палитра</h2>
+          </div>
+          <div class="palette">
+            <div class="palette__swatch">
+              <div class="palette__color" style="background: #6B5F4C;"></div>
+              <div class="palette__name">Оливковый</div>
+              <div class="palette__hex">#6B5F4C</div>
+            </div>
+            <div class="palette__swatch">
+              <div class="palette__color" style="background: #2C1B10;"></div>
+              <div class="palette__name">Тёмно-коричневый</div>
+              <div class="palette__hex">#2C1B10</div>
+            </div>
+            <div class="palette__swatch">
+              <div class="palette__color" style="background: #F5F0E6;"></div>
+              <div class="palette__name">Светлый бежевый</div>
+              <div class="palette__hex">#F5F0E6</div>
+            </div>
+            <div class="palette__swatch">
+              <div class="palette__color" style="background: #D8C8D8;"></div>
+              <div class="palette__name">Розово-сиреневый</div>
+              <div class="palette__hex">#D8C8D8</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography -->
+        <div class="brandbook-section fade-in" id="typography">
+          <div class="section-title">
+            <span class="accent-text">Шрифты</span>
+            <h2>Типографика</h2>
+          </div>
+          <div class="typography-showcase">
+            <div class="type-sample">
+              <div class="type-sample__label">Montserrat Bold — 32px (H1)</div>
+              <div class="type-sample--h1">Pure&amp;Bloom</div>
+            </div>
+            <div class="type-sample">
+              <div class="type-sample__label">Montserrat Bold — 24px (H2)</div>
+              <div class="type-sample--h2">Красота начинается с заботы</div>
+            </div>
+            <div class="type-sample">
+              <div class="type-sample__label">Lato Regular — 16px (основной текст)</div>
+              <div class="type-sample--body">Натуральная косметика, созданная с любовью к природе и заботой о вашей коже. Каждый продукт — ритуал уверенности.</div>
+            </div>
+            <div class="type-sample">
+              <div class="type-sample__label">Playfair Display Italic — 18px (акценты)</div>
+              <div class="type-sample--accent">Позвольте себе момент заботы</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Voice -->
+        <div class="brandbook-section fade-in" id="voice">
+          <div class="section-title">
+            <span class="accent-text">Коммуникация</span>
+            <h2>Голос бренда</h2>
+          </div>
+          <p class="section-subtitle">Тон: тёплый, доверительный, вдохновляющий. Обращение — на «вы».</p>
+          <div class="voice-examples">
+            <div class="voice-card">
+              <p class="voice-card__quote">«Позвольте себе момент заботы»</p>
+            </div>
+            <div class="voice-card">
+              <p class="voice-card__quote">«Ваша кожа заслуживает нежности»</p>
+            </div>
+            <div class="voice-card">
+              <p class="voice-card__quote">«Красота — это уверенность в каждом прикосновении»</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rules -->
+        <div class="brandbook-section fade-in" id="rules">
+          <div class="section-title">
+            <span class="accent-text">Гайдлайны</span>
+            <h2>Правила применения</h2>
+          </div>
+          <div class="rules-grid">
+            <div class="rules-card rules-card--do">
+              <h3 class="rules-card__title">Можно и нужно</h3>
+              <ul>
+                <li>Размещать логотип на однотонных фонах палитры бренда</li>
+                <li>Сочетать с фото: руки с кремом на фоне природы</li>
+                <li>Использовать изображения сбора трав и натуральных ингредиентов</li>
+                <li>Соблюдать минимальный отступ вокруг логотипа</li>
+                <li>Применять плавные градиенты между фирменными оттенками</li>
+              </ul>
+            </div>
+            <div class="rules-card rules-card--dont">
+              <h3 class="rules-card__title">Нельзя</h3>
+              <ul>
+                <li>Размещать логотип на пёстрых и контрастных фонах</li>
+                <li>Менять цвета логотипа</li>
+                <li>Искажать пропорции или поворачивать символ</li>
+                <li>Использовать агрессивные шрифты вне фирменной типографики</li>
+                <li>Добавлять тени и эффекты к логотипу</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mockups -->
+        <div class="brandbook-section fade-in" id="mockups">
+          <div class="section-title">
+            <span class="accent-text">Применение</span>
+            <h2>Носители фирменного стиля</h2>
+          </div>
+          <div class="mockups-grid">
+            <div class="mockup-card">
+              <div class="mockup-card__visual mockup-card__visual--packaging">
+                <img src="images/итог.png" alt="Макет упаковки — тюбик крема с ботаническим орнаментом" class="mockup-card__img">
+              </div>
+              <div class="mockup-card__label">Упаковка — тюбик крема с ботаническим орнаментом</div>
+            </div>
+            <div class="mockup-card">
+              <div class="mockup-card__visual mockup-card__visual--uniform">
+                <img src="images/халат.png" alt="Макет униформы — халат косметолога с вышитым логотипом" class="mockup-card__img">
+              </div>
+              <div class="mockup-card__label">Униформа — халат косметолога с вышитым логотипом</div>
+            </div>
+            <div class="mockup-card">
+              <div class="mockup-card__visual mockup-card__visual--transport">
+                <img src="images/авто.png" alt="Макет транспорта — фургон доставки с градиентным фоном" class="mockup-card__img">
+              </div>
+              <div class="mockup-card__label">Транспорт — фургон доставки с градиентным фоном</div>
+            </div>
+            <div class="mockup-card">
+              <div class="mockup-card__visual mockup-card__visual--web">
+                <img src="images/веб.png" alt="Веб-элементы — шапка сайта, кнопки и карточки" class="mockup-card__img">
+              </div>
+              <div class="mockup-card__label">Веб — шапка сайта, кнопки и карточки</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="" class="logo__img" width="40" height="40">
+          Pure&amp;Bloom
+        </a>
+        <p>Натуральная косметика для развития женской энергии и уверенности в себе.</p>
+      </div>
+      <div>
+        <h3 class="footer__title">Навигация</h3>
+        <ul class="footer__links">
+          <li><a href="about.html">О фабрике</a></li>
+          <li><a href="products.html">Продукция</a></li>
+          <li><a href="production.html">Производство</a></li>
+          <li><a href="brandbook.html">Брендбук</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__title">Контакты</h3>
+        <ul class="footer__links">
+          <li><a href="tel:+73472001234">+7 (347) 200-12-34</a></li>
+          <li><a href="mailto:pure&bloom@mail.com">pure&amp;bloom@mail.com</a></li>
+          <li>г. Уфа, Россия</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Pure&amp;Bloom. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/brandbook.js"></script>
+</body>
+</html>

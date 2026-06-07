@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <defs>
+    <linearGradient id="van-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B5F4C"/>
+      <stop offset="50%" stop-color="#5A4F3E"/>
+      <stop offset="100%" stop-color="#2C1B10"/>
+    </linearGradient>
+    <linearGradient id="van-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7A6E5C"/>
+      <stop offset="100%" stop-color="#6B5F4C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="#E8DDD0"/>
+  <!-- Road -->
+  <rect y="195" width="400" height="55" fill="#D4C8BC"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="#F5F0E6" stroke-width="2" stroke-dasharray="20 15" opacity="0.5"/>
+  <!-- Van shadow -->
+  <ellipse cx="200" cy="200" rx="120" ry="10" fill="#2C1B10" opacity="0.12"/>
+  <!-- Van body -->
+  <rect x="70" y="95" width="220" height="100" rx="8" fill="url(#van-side)" stroke="#2C1B10" stroke-width="1.5"/>
+  <!-- Van cabin -->
+  <path d="M70 115 L70 175 L40 175 L55 105 Q60 95 75 95 L90 95 Z" fill="url(#van-bg)" stroke="#2C1B10" stroke-width="1.5"/>
+  <!-- Windshield -->
+  <path d="M58 108 L72 100 L88 100 L82 130 L52 140 Z" fill="#D8C8D8" fill-opacity="0.4" stroke="#2C1B10" stroke-width="1"/>
+  <!-- Side panel with gradient branding -->
+  <rect x="100" y="105" width="175" height="80" rx="4" fill="url(#van-bg)" opacity="0.85"/>
+  <!-- Logo on van -->
+  <circle cx="145" cy="145" r="18" fill="#F5F0E6" opacity="0.9"/>
+  <ellipse cx="145" cy="137" rx="6" ry="9" fill="#D8C8D8"/>
+  <ellipse cx="145" cy="137" rx="6" ry="9" fill="#D8C8D8" transform="rotate(72 145 145)"/>
+  <ellipse cx="145" cy="137" rx="6" ry="9" fill="#D8C8D8" transform="rotate(144 145 145)"/>
+  <ellipse cx="145" cy="137" rx="6" ry="9" fill="#D8C8D8" transform="rotate(216 145 145)"/>
+  <ellipse cx="145" cy="137" rx="6" ry="9" fill="#D8C8D8" transform="rotate(288 145 145)"/>
+  <path d="M145 141 C142 146 142 150 145 153 C148 150 148 146 145 141Z" fill="#F5F0E6"/>
+  <text x="195" y="140" font-family="sans-serif" font-weight="bold" font-size="18" fill="#F5F0E6">Pure&amp;Bloom</text>
+  <text x="195" y="158" font-family="Georgia, serif" font-style="italic" font-size="9" fill="#D8C8D8">=0BC@0;L=0O :>A<5B8:0</text>
+  <!-- Botanical accent -->
+  <path d="M270 120 Q275 135 268 150" stroke="#D8C8D8" stroke-width="1" fill="none" opacity="0.6"/>
+  <circle cx="272" cy="118" r="4" fill="#D8C8D8" opacity="0.5"/>
+  <!-- Wheels -->
+  <circle cx="110" cy="195" r="18" fill="#2C1B10"/>
+  <circle cx="110" cy="195" r="10" fill="#6B5F4C"/>
+  <circle cx="110" cy="195" r="4" fill="#F5F0E6"/>
+  <circle cx="250" cy="195" r="18" fill="#2C1B10"/>
+  <circle cx="250" cy="195" r="10" fill="#6B5F4C"/>
+  <circle cx="250" cy="195" r="4" fill="#F5F0E6"/>
+  <!-- Headlight -->
+  <rect x="38" y="148" width="10" height="8" rx="2" fill="#F5F0E6" opacity="0.7"/>
+</svg>

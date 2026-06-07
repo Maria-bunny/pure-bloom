@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="28" r="8" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="1.5"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(45 32 28)"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(90 32 28)"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(135 32 28)"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(180 32 28)"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(225 32 28)"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(270 32 28)"/>
+  <ellipse cx="32" cy="14" rx="4" ry="10" fill="none" stroke="#6B5F4C" stroke-width="1.2" transform="rotate(315 32 28)"/>
+  <path d="M32 36 L32 56" stroke="#6B5F4C" stroke-width="1.5"/>
+  <path d="M28 48 Q32 44 36 48" stroke="#6B5F4C" stroke-width="1" fill="none"/>
+</svg>

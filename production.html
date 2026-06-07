@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Производство Pure&Bloom — от сбора трав до упаковки">
+  <title>Производство — Pure&Bloom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/production.css">
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Pure&Bloom — на главную">
+        <img src="images/logo.svg" alt="" class="logo__img" width="40" height="40">
+        Pure&amp;Bloom
+      </a>
+      <nav class="nav" role="navigation" aria-label="Основная навигация">
+        <button class="nav__toggle" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="about.html" class="nav__link">О фабрике</a></li>
+          <li><a href="products.html" class="nav__link">Продукция</a></li>
+          <li><a href="production.html" class="nav__link">Производство</a></li>
+          <li><a href="brandbook.html" class="nav__link">Брендбук</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title fade-in">Производство</h1>
+        <p class="page-hero__subtitle fade-in">От луга до вашей косметички — каждый этап под контролем</p>
+      </div>
+    </section>
+
+    <!-- Step gallery -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-title fade-in">
+          <span class="accent-text">Процесс</span>
+          <h2 id="steps-title">Этапы производства</h2>
+        </div>
+        <p class="section-subtitle fade-in">Нажмите на этап, чтобы узнать подробности</p>
+
+        <!-- Фото этапов: положите свои файлы в images/production/ (step-01.jpg … step-06.jpg) -->
+        <div class="steps-gallery fade-in" role="list">
+          <article class="step-card" role="listitem" tabindex="0">
+            <span class="step-card__number">1</span>
+            <img src="images/production/step-01.jpg" alt="Сбор трав" class="step-card__image" width="400" height="250" onerror="this.onerror=null;this.src='images/icons/leaf.svg'">
+            <div class="step-card__body">
+              <h3 class="step-card__title">Сбор трав</h3>
+              <p class="step-card__text">Ручной сбор в экологически чистых районах</p>
+            </div>
+          </article>
+          <article class="step-card" role="listitem" tabindex="0">
+            <span class="step-card__number">2</span>
+            <img src="images/production/step-02.jpg" alt="Сушка и подготовка" class="step-card__image" width="400" height="250" onerror="this.onerror=null;this.src='images/icons/chamomile.svg'">
+            <div class="step-card__body">
+              <h3 class="step-card__title">Сушка и подготовка</h3>
+              <p class="step-card__text">Щадящая сушка при контролируемой температуре</p>
+            </div>
+          </article>
+          <article class="step-card" role="listitem" tabindex="0">
+            <span class="step-card__number">3</span>
+            <img src="images/production/step-03.jpg" alt="Экстракция" class="step-card__image" width="400" height="250" onerror="this.onerror=null;this.src='images/icons/linden.svg'">
+            <div class="step-card__body">
+              <h3 class="step-card__title">Экстракция</h3>
+              <p class="step-card__text">Экологичные методы извлечения активов</p>
+            </div>
+          </article>
+          <article class="step-card" role="listitem" tabindex="0">
+            <span class="step-card__number">4</span>
+            <img src="images/production/step-04.jpg" alt="Смешивание формул" class="step-card__image" width="400" height="250" onerror="this.onerror=null;this.src='images/icons/rosehip.svg'">
+            <div class="step-card__body">
+              <h3 class="step-card__title">Смешивание формул</h3>
+              <p class="step-card__text">Точные пропорции по рецептурам Марии</p>
+            </div>
+          </article>
+          <article class="step-card" role="listitem" tabindex="0">
+            <span class="step-card__number">5</span>
+            <img src="images/production/step-05.jpg" alt="Контроль качества" class="step-card__image" width="400" height="250" onerror="this.onerror=null;this.src='images/icons/eco.svg'">
+            <div class="step-card__body">
+              <h3 class="step-card__title">Контроль качества</h3>
+              <p class="step-card__text">Многоступенчатая проверка каждой партии</p>
+            </div>
+          </article>
+          <article class="step-card" role="listitem" tabindex="0">
+            <span class="step-card__number">6</span>
+            <img src="images/коробка.png" alt="Упаковка" class="step-card__image" width="400" height="250" onerror="this.onerror=null;this.src='images/products/cream-linden.svg'">
+            <div class="step-card__body">
+              <h3 class="step-card__title">Упаковка</h3>
+              <p class="step-card__text">Экологичная упаковка с ботаническим орнаментом</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Step detail panel -->
+        <div class="step-detail fade-in" aria-live="polite">
+          <img src="images/production/step-01.jpg" alt="" class="step-detail__image" width="500" height="312" onerror="this.onerror=null;this.src='images/icons/leaf.svg'">
+          <div>
+            <h3 class="step-detail__title">Сбор трав</h3>
+            <p class="step-detail__text">Наши травники вручную собирают липовый цвет, ромашку и другие растения в экологически чистых районах Башкортостана. Сбор происходит в оптимальное время — когда растения максимально насыщены полезными веществами.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality -->
+    <section class="section section--alt" aria-labelledby="quality-title">
+      <div class="container">
+        <div class="section-title fade-in">
+          <span class="accent-text">Качество</span>
+          <h2 id="quality-title">Ручной контроль и экологичные технологии</h2>
+        </div>
+        <p class="section-subtitle fade-in">Мы не используем агрессивные растворители и не экономим на ингредиентах. Каждый продукт проходит проверку технологом и основательницей бренда.</p>
+        <div class="quality-block fade-in">
+          <div class="quality-item">
+            <img src="images/icons/eco.svg" alt="" class="quality-item__icon" aria-hidden="true">
+            <h3 class="quality-item__title">Экологичность</h3>
+            <p class="quality-item__text">Перерабатываемая упаковка, возобновляемые ингредиенты, минимальный углеродный след</p>
+          </div>
+          <div class="quality-item">
+            <img src="images/icons/leaf.svg" alt="" class="quality-item__icon" aria-hidden="true">
+            <h3 class="quality-item__title">Ручной контроль</h3>
+            <p class="quality-item__text">Каждая партия проверяется вручную — от текстуры до микробиологической чистоты</p>
+          </div>
+          <div class="quality-item">
+            <img src="images/icons/rosehip.svg" alt="" class="quality-item__icon" aria-hidden="true">
+            <h3 class="quality-item__title">Прозрачность</h3>
+            <p class="quality-item__text">Полный состав на этикетке. Мы рассказываем, откуда каждый ингредиент</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="" class="logo__img" width="40" height="40">
+          Pure&amp;Bloom
+        </a>
+        <p>Натуральная косметика для развития женской энергии и уверенности в себе.</p>
+      </div>
+      <div>
+        <h3 class="footer__title">Навигация</h3>
+        <ul class="footer__links">
+          <li><a href="about.html">О фабрике</a></li>
+          <li><a href="products.html">Продукция</a></li>
+          <li><a href="production.html">Производство</a></li>
+          <li><a href="brandbook.html">Брендбук</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__title">Контакты</h3>
+        <ul class="footer__links">
+          <li><a href="tel:+73472001234">+7 (347) 200-12-34</a></li>
+          <li><a href="mailto:pure&bloom@mail.com">pure&amp;bloom@mail.com</a></li>
+          <li>г. Уфа, Россия</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Pure&amp;Bloom. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/production.js"></script>
+</body>
+</html>

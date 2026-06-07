@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Продукция Pure&Bloom — натуральная косметика для ухода за кожей">
+  <title>Продукция — Pure&Bloom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Pure&Bloom — на главную">
+        <img src="images/logo.svg" alt="" class="logo__img" width="40" height="40">
+        Pure&amp;Bloom
+      </a>
+      <nav class="nav" role="navigation" aria-label="Основная навигация">
+        <button class="nav__toggle" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="about.html" class="nav__link">О фабрике</a></li>
+          <li><a href="products.html" class="nav__link">Продукция</a></li>
+          <li><a href="production.html" class="nav__link">Производство</a></li>
+          <li><a href="brandbook.html" class="nav__link">Брендбук</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title fade-in">Продукция</h1>
+        <p class="page-hero__subtitle fade-in">Каждый продукт — ритуал заботы, усиливающий вашу женскую энергию</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="catalog-title">
+      <div class="container">
+
+        <!-- Filters -->
+        <div class="products-filters fade-in" role="search" aria-label="Фильтры продукции">
+          <div class="filter-group">
+            <div class="filter-group__label">Тип кожи</div>
+            <div class="filters">
+              <button class="filter-btn filter-btn--active" data-filter="skin" data-value="all">Все</button>
+              <button class="filter-btn" data-filter="skin" data-value="sensitive">Чувствительная</button>
+              <button class="filter-btn" data-filter="skin" data-value="dry">Сухая</button>
+              <button class="filter-btn" data-filter="skin" data-value="normal">Нормальная</button>
+              <button class="filter-btn" data-filter="skin" data-value="combination">Комбинированная</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <div class="filter-group__label">Назначение</div>
+            <div class="filters">
+              <button class="filter-btn filter-btn--active" data-filter="purpose" data-value="all">Все</button>
+              <button class="filter-btn" data-filter="purpose" data-value="moisturizing">Увлажнение</button>
+              <button class="filter-btn" data-filter="purpose" data-value="soothing">Успокоение</button>
+              <button class="filter-btn" data-filter="purpose" data-value="nourishing">Питание</button>
+              <button class="filter-btn" data-filter="purpose" data-value="antiage">Антивозрастной</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <div class="filter-group__label">Эффект</div>
+            <div class="filters">
+              <button class="filter-btn filter-btn--active" data-filter="effect" data-value="all">Все</button>
+              <button class="filter-btn" data-filter="effect" data-value="glow">Сияние</button>
+              <button class="filter-btn" data-filter="effect" data-value="softness">Мягкость</button>
+              <button class="filter-btn" data-filter="effect" data-value="elasticity">Упругость</button>
+              <button class="filter-btn" data-filter="effect" data-value="calm">Спокойствие</button>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="catalog-title" class="sr-only">Каталог продукции</h2>
+
+        <!-- Фото товаров: положите свои файлы в images/products/photos/ (jpg или png) -->
+        <div class="products-grid">
+
+          <article class="product-card" data-skin="sensitive" data-purpose="moisturizing" data-effect="softness">
+            <div class="product-card__image-wrap">
+              <img src="images/крем.png" alt="Увлажняющий крем с липовым цветом" class="product-card__image" width="300" height="300" loading="lazy" onerror="this.onerror=null;this.src='images/products/cream-linden.svg'">
+              <span class="product-card__tag">Бестселлер</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Увлажняющий крем с липовым цветом</h3>
+              <p class="product-card__ingredients">Липовый цвет, гиалуроновая кислота, масло шиповника</p>
+              <p class="product-card__desc">Лёгкая текстура глубоко увлажняет и успокаивает чувствительную кожу. Идеален для ежедневного утреннего ритуала.</p>
+              <p class="product-card__energy">Помогает почувствовать нежность и уверенность с первого прикосновения</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-skin="sensitive" data-purpose="soothing" data-effect="calm">
+            <div class="product-card__image-wrap">
+              <img src="images/гель.png" alt="Успокаивающий гель с ромашкой" class="product-card__image" width="300" height="300" loading="lazy" onerror="this.onerror=null;this.src='images/products/gel-chamomile.svg'">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Успокаивающий гель с ромашкой</h3>
+              <p class="product-card__ingredients">Экстракт ромашки, алоэ вера, пантенол</p>
+              <p class="product-card__desc">Мгновенно снимает раздражение и покраснение. Гелевая формула освежает и восстанавливает комфорт кожи.</p>
+              <p class="product-card__energy">Возвращает спокойствие и внутреннюю гармонию</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-skin="dry" data-purpose="nourishing" data-effect="elasticity">
+            <div class="product-card__image-wrap">
+              <img src="images/пит.png" alt="Питательный крем с маслом шиповника" class="product-card__image" width="300" height="300" loading="lazy" onerror="this.onerror=null;this.src='images/products/cream-rosehip.svg'">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Питательный крем с маслом шиповника</h3>
+              <p class="product-card__ingredients">Масло шиповника, витамин E, масло ши</p>
+              <p class="product-card__desc">Насыщенная формула питает сухую кожу, восстанавливает липидный барьер и придаёт упругость.</p>
+              <p class="product-card__energy">Пробуждает женскую силу через заботу о теле</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-skin="normal" data-purpose="moisturizing" data-effect="glow">
+            <div class="product-card__image-wrap">
+              <img src="images/сыворотка.png" alt="Сыворотка с гиалуроновой кислотой" class="product-card__image" width="300" height="300" loading="lazy" onerror="this.onerror=null;this.src='images/products/serum-hyaluronic.svg'">
+              <span class="product-card__tag">Новинка</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Сыворотка с гиалуроновой кислотой</h3>
+              <p class="product-card__ingredients">Гиалуроновая кислота, экстракт липы, ниацинамид</p>
+              <p class="product-card__desc">Концентрированная сыворотка увлажняет на глубоком уровне и придаёт коже здоровое сияние.</p>
+              <p class="product-card__energy">Усиливает уверенность через сияющую, ухоженную кожу</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-skin="combination" data-purpose="soothing" data-effect="calm">
+            <div class="product-card__image-wrap">
+              <img src="images/маска.png" alt="Маска с лавандой" class="product-card__image" width="300" height="300" loading="lazy" onerror="this.onerror=null;this.src='images/products/mask-lavender.svg'">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Маска с лавандой</h3>
+              <p class="product-card__ingredients">Экстракт лаванды, каолин, масло жожоба</p>
+              <p class="product-card__desc">Еженедельный ритуал для глубокого очищения и расслабления. Аромат лаванды снимает напряжение.</p>
+              <p class="product-card__energy">Создаёт пространство для заботы о себе и перезагрузки</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-skin="dry" data-purpose="antiage" data-effect="glow">
+            <div class="product-card__image-wrap">
+              <img src="images/масло.png" alt="Масло для вечернего ухода" class="product-card__image" width="300" height="300" loading="lazy" onerror="this.onerror=null;this.src='images/products/oil-evening.svg'">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Масло для вечернего ухода</h3>
+              <p class="product-card__ingredients">Масло шиповника, ретинол растительный, сквалан</p>
+              <p class="product-card__desc">Ночной ритуал восстановления. Масло работает во сне, обновляя кожу и разглаживая морщинки.</p>
+              <p class="product-card__energy">Помогает просыпаться с ощущением обновления и силы</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="products-empty" role="status">По выбранным фильтрам продукты не найдены. Попробуйте изменить параметры.</p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="" class="logo__img" width="40" height="40">
+          Pure&amp;Bloom
+        </a>
+        <p>Натуральная косметика для развития женской энергии и уверенности в себе.</p>
+      </div>
+      <div>
+        <h3 class="footer__title">Навигация</h3>
+        <ul class="footer__links">
+          <li><a href="about.html">О фабрике</a></li>
+          <li><a href="products.html">Продукция</a></li>
+          <li><a href="production.html">Производство</a></li>
+          <li><a href="brandbook.html">Брендбук</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__title">Контакты</h3>
+        <ul class="footer__links">
+          <li><a href="tel:+73472001234">+7 (347) 200-12-34</a></li>
+          <li><a href="mailto:pure&bloom@mail.com">pure&amp;bloom@mail.com</a></li>
+          <li>г. Уфа, Россия</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Pure&amp;Bloom. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

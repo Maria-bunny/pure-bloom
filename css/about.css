@@ -1,0 +1,102 @@
+/* Pure&Bloom — About page */
+
+.mission-block {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto var(--space-lg);
+}
+
+.mission-block p {
+  font-size: 18px;
+  color: var(--color-olive);
+  line-height: 1.7;
+}
+
+/* Values grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.value-item {
+  text-align: center;
+  padding: var(--space-md) var(--space-sm);
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-normal);
+}
+
+.value-item:hover {
+  transform: translateY(-4px);
+}
+
+.value-item__icon {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto var(--space-xs);
+}
+
+.value-item__name {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* History */
+.history {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.history p {
+  margin-bottom: var(--space-sm);
+  color: var(--color-olive);
+  line-height: 1.7;
+}
+
+.history__timeline {
+  position: relative;
+  padding-left: var(--space-md);
+  border-left: 2px solid var(--color-lilac);
+  margin: var(--space-md) 0;
+}
+
+.history__event {
+  position: relative;
+  margin-bottom: var(--space-md);
+  padding-left: var(--space-sm);
+}
+
+.history__event::before {
+  content: '';
+  position: absolute;
+  left: calc(-1 * var(--space-md) - 5px);
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  background: var(--color-olive);
+  border-radius: 50%;
+}
+
+.history__year {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-lilac);
+  margin-bottom: 4px;
+}
+
+@media (max-width: 900px) {
+  .values-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

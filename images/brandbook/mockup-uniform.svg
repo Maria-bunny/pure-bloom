@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <rect width="400" height="250" fill="#F5F0E6"/>
+  <!-- Hanger -->
+  <path d="M200 28 L200 42" stroke="#6B5F4C" stroke-width="2"/>
+  <path d="M175 42 Q200 30 225 42" stroke="#6B5F4C" stroke-width="2" fill="none"/>
+  <!-- Coat body -->
+  <path d="M155 48 L145 210 L255 210 L245 48 Z" fill="#FFFFFF" stroke="#6B5F4C" stroke-width="1.5"/>
+  <!-- Collar -->
+  <path d="M170 48 L200 68 L230 48" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="1.2"/>
+  <!-- Lapels -->
+  <path d="M170 68 L155 120 L175 115 L185 75 Z" fill="#EDE6DA" stroke="#6B5F4C" stroke-width="1"/>
+  <path d="M230 68 L245 120 L225 115 L215 75 Z" fill="#EDE6DA" stroke="#6B5F4C" stroke-width="1"/>
+  <!-- Buttons -->
+  <circle cx="200" cy="95" r="3" fill="#6B5F4C" opacity="0.4"/>
+  <circle cx="200" cy="115" r="3" fill="#6B5F4C" opacity="0.4"/>
+  <circle cx="200" cy="135" r="3" fill="#6B5F4C" opacity="0.4"/>
+  <circle cx="200" cy="155" r="3" fill="#6B5F4C" opacity="0.4"/>
+  <!-- Pockets -->
+  <rect x="165" y="145" width="28" height="22" rx="3" fill="none" stroke="#6B5F4C" stroke-width="0.8" opacity="0.5"/>
+  <rect x="207" y="145" width="28" height="22" rx="3" fill="none" stroke="#6B5F4C" stroke-width="0.8" opacity="0.5"/>
+  <!-- Embroidered logo on chest -->
+  <circle cx="200" cy="108" r="16" fill="#F5F0E6" stroke="#D8C8D8" stroke-width="1.5"/>
+  <ellipse cx="200" cy="100" rx="5" ry="8" fill="#D8C8D8" opacity="0.6"/>
+  <ellipse cx="200" cy="100" rx="5" ry="8" fill="#D8C8D8" opacity="0.6" transform="rotate(72 200 108)"/>
+  <ellipse cx="200" cy="100" rx="5" ry="8" fill="#D8C8D8" opacity="0.6" transform="rotate(144 200 108)"/>
+  <ellipse cx="200" cy="100" rx="5" ry="8" fill="#D8C8D8" opacity="0.6" transform="rotate(216 200 108)"/>
+  <ellipse cx="200" cy="100" rx="5" ry="8" fill="#D8C8D8" opacity="0.6" transform="rotate(288 200 108)"/>
+  <path d="M200 104 C197 109 197 113 200 116 C203 113 203 109 200 104Z" fill="#F5F0E6" stroke="#6B5F4C" stroke-width="0.6"/>
+  <!-- Sleeves -->
+  <path d="M145 55 Q115 80 110 130 L130 135 Q132 90 155 75 Z" fill="#FFFFFF" stroke="#6B5F4C" stroke-width="1.2"/>
+  <path d="M255 55 Q285 80 290 130 L270 135 Q268 90 245 75 Z" fill="#FFFFFF" stroke="#6B5F4C" stroke-width="1.2"/>
+  <!-- Label -->
+  <text x="200" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6B5F4C" opacity="0.6">E0;0B :>A<5B>;>30</text>
+</svg>

@@ -1,0 +1,76 @@
+/* Pure&Bloom — Products page */
+
+.products-filters {
+  background: var(--color-white);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.filter-group {
+  margin-bottom: var(--space-sm);
+}
+
+.filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.filter-group__label {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-olive);
+  margin-bottom: var(--space-xs);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+/* Product card hidden state for filtering */
+.product-card--hidden {
+  display: none;
+}
+
+.product-card--fade-in {
+  animation: productFadeIn 0.4s ease forwards;
+}
+
+@keyframes productFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.products-empty {
+  text-align: center;
+  padding: var(--space-xl);
+  color: var(--color-olive);
+  display: none;
+}
+
+.products-empty--visible {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
